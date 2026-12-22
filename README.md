@@ -1,9 +1,11 @@
 [![Varbase](https://raw.githubusercontent.com/Vardot/varbase/11.0.x/images/varbase-logo.png)](https://www.drupal.org/project/varbase)
 
 # Varbase News Base
-[![pipeline status](https://git.drupalcode.org/project/varbase_news_base/badges/1.0.x/pipeline.svg)](https://git.drupalcode.org/project/varbase_news_base/-/pipelines)
+[![pipeline status](https://git.drupalcode.org/project/varbase_news_base/badges/1.1.x/pipeline.svg)](https://git.drupalcode.org/project/varbase_news_base/-/pipelines)
 [![Varbase News Base](https://img.shields.io/badge/Varbase%20News%20Base-1.0.8-0d6efc?labelColor=001d38&style=flat-square)](https://git.drupalcode.org/project/varbase_news_base/-/pipelines?ref=1.0.8)
-[![Automated Functional Testing](https://git.drupalcode.org/project/varbase_project/badges/11.0.x/pipeline.svg)](https://git.drupalcode.org/project/varbase_project/-/pipelines)
+[![Automated Functional Testing](https://git.drupalcode.org/project/varbase_project/badges/11.1.x/pipeline.svg)](https://git.drupalcode.org/project/varbase_project/-/pipelines)
+
+> **1.1.x is the Drupal 12 line** (`1.1.x-dev`, no release yet). It supports Drupal 12 only. Drupal 11 sites update to 1.0.x first, upgrade to Drupal 12, then move to 1.1.x.
 
 A recipe to provide a news post content type, listing page, and related configuration for Varbase. Use News to publish news posts by different authors in the News section of the site.
 
