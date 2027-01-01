@@ -3,6 +3,6 @@ status: true
 dependencies: []
 name: 'News Categories'
 vid: news_categories
-description: ''
+description: 'Groups news by topic.'
 weight: 0
 new_revision: false
