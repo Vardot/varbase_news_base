@@ -35,7 +35,7 @@ This recipe builds on top of the Varbase Content Base, Media Base, SEO Base, and
 - **News** (`news`): A views listing with multiple displays:
   - **All News Posts**: Paginated listing with Better Exposed Filters for tags and categories
   - **Latest News Posts**: Block showing the 3 most recent posts
-  - **Related News Posts**: Block showing related posts based on shared tags
+  - **Related News Posts**: Block showing 3 posts that share a tag, or the most recent posts when none does
   - **RSS Feed**: News content RSS feed
 
 ### View Modes
