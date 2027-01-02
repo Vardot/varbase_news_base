@@ -7,6 +7,24 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.0.9] - 2027-01-02
+### Added
+- Add structured data for news ([#3639160](https://git.drupalcode.org/project/varbase_news_base/-/work_items/3639160)).
+
+### Fixed
+- Related news posts: read all tags, and show the latest news posts when nothing is related. Existing sites
+  keep their view
+  ([#3639157](https://git.drupalcode.org/project/varbase_news_base/-/work_items/3639157)).
+- The recipe can be added to a site that already exists
+  ([#3639156](https://git.drupalcode.org/project/varbase_news_base/-/work_items/3639156)).
+- Fix scheduled news posts that stayed a draft
+  ([#3639158](https://git.drupalcode.org/project/varbase_news_base/-/work_items/3639158)).
+- Fix the filters of the news list, and add a text for a search without a match
+  ([#3639159](https://git.drupalcode.org/project/varbase_news_base/-/work_items/3639159)).
+
+### Changed
+- Require the newest releases of the Varbase recipes.
+
 ## [1.0.8] - 2026-11-25
 ### Changed
 - Use caret constraints and allow Drupal 11.4 and later and Drupal 12 in Varbase News Base recipe ([#3639153](https://git.drupalcode.org/project/varbase_news_base/-/work_items/3639153)).
@@ -133,7 +151,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   constraints (`~4.0.0` / `~1.0.0`).
 - Update the version badge to `1.0.0-alpha1` in `README.md`.
 
-[Unreleased]: https://git.drupalcode.org/project/varbase_news_base/-/compare/1.0.8...1.0.x
+[Unreleased]: https://git.drupalcode.org/project/varbase_news_base/-/compare/1.0.9...1.0.x
+[1.0.9]: https://git.drupalcode.org/project/varbase_news_base/-/compare/1.0.8...1.0.9
 [1.0.8]: https://git.drupalcode.org/project/varbase_news_base/-/compare/1.0.7...1.0.8
 [1.0.7]: https://git.drupalcode.org/project/varbase_news_base/-/compare/1.0.6...1.0.7
 [1.0.6]: https://git.drupalcode.org/project/varbase_news_base/-/compare/1.0.5...1.0.6
