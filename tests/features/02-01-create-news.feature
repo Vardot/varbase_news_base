@@ -24,3 +24,12 @@ Feature: News Base - Authoring a news post
      Then I should see "Varbase Example Authoring News 73501"
      When I delete the news post I am viewing
      Then I should see "has been deleted"
+
+  # The states of a planned post are ready, so a date is enough to plan it.
+  @check @local @development @staging @production
+  Scenario: The scheduling options publish and archive by default
+    Given I am a logged in user with the "Content editor" user
+     When I go to "/node/add/news"
+      And wait
+     Then the option "Published" should be selected within the select element "[name='publish_state']"
+      And the option "Archived / Unpublished" should be selected within the select element "[name='unpublish_state']"

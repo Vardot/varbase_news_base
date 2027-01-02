@@ -1,0 +1,21 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.news
+  module:
+    - options
+id: node.news.unpublish_state
+field_name: unpublish_state
+entity_type: node
+bundle: news
+label: 'Unpublish state'
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: archived
+default_value_callback: ''
+settings: {  }
+field_type: list_string
