@@ -416,6 +416,20 @@ display:
                 select_all_none: false
                 select_all_none_nested: false
                 display_inline: false
+      empty:
+        area:
+          id: area
+          table: views
+          field: area
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: text
+          empty: true
+          content:
+            value: '<p>No news posts match. Change or reset the filters.</p>'
+            format: full_html
+          tokenize: false
       filters:
         type:
           id: type
@@ -557,7 +571,7 @@ display:
           exposed: true
           expose:
             operator_id: field_tags_target_id_op
-            label: Industry
+            label: Tags
             description: ''
             use_operator: false
             operator: field_tags_target_id_op
@@ -698,6 +712,7 @@ display:
           relationship: none
           view_mode: impressed_card_medium
       defaults:
+        empty: false
         use_ajax: false
         pager: false
         exposed_form: false
@@ -706,7 +721,7 @@ display:
         filters: false
         filter_groups: false
         header: false
-      use_ajax: true
+      use_ajax: false
       display_description: ''
       header:
         area:
@@ -847,6 +862,20 @@ display:
                 select_all_none: false
                 select_all_none_nested: false
                 display_inline: false
+      empty:
+        area:
+          id: area
+          table: views
+          field: area
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: text
+          empty: true
+          content:
+            value: '<p>No news posts match. Change or reset the filters.</p>'
+            format: full_html
+          tokenize: false
       filters:
         type:
           id: type
@@ -988,7 +1017,7 @@ display:
           exposed: true
           expose:
             operator_id: field_tags_target_id_op
-            label: Industry
+            label: Tags
             description: ''
             use_operator: false
             operator: field_tags_target_id_op
@@ -1129,6 +1158,7 @@ display:
           relationship: none
           view_mode: impressed_card_medium
       defaults:
+        empty: false
         use_ajax: false
         pager: false
         exposed_form: false
@@ -1137,7 +1167,7 @@ display:
         filters: false
         filter_groups: false
         header: false
-      use_ajax: true
+      use_ajax: false
       display_description: ''
       header:
         area:

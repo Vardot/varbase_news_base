@@ -30,3 +30,18 @@ Feature: News Base - News listing filters
       And I press "Apply Filter"
       And wait
      Then the news result summary should show a total of 8
+
+  # Without a match the listing says so, and "Back" returns to all posts.
+  @check @local @development @staging @production
+  Scenario: A keyword without a match says so, and Back returns to the list
+    Given I am an anonymous user
+     When I go to "/news"
+      And wait
+      And I fill in "Search by" with "no such news 73599"
+      And I press "Apply Filter"
+      And wait
+     Then I should see "No news posts match. Change or reset the filters."
+     When I go back
+      And wait
+     Then current url should not have the "search" parameter
+      And I should not see "No news posts match."

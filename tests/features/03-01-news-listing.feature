@@ -18,13 +18,13 @@ Feature: News Base - News listing
       And "a[href='/news/varbase-example-news-01']" should have a count of 1
 
   # The recipe exposes a keyword ("Search by") filter plus the Type (News
-  # Categories) and Industry (Tags) taxonomy filters. Assert all three are
+  # Categories) and Tags taxonomy filters. Assert all three are
   # present so a regression that drops one is caught.
   @check @local @development @staging @production
-  Scenario: The news listing exposes the keyword, Type and Industry filters
+  Scenario: The news listing exposes the keyword, Type and Tags filters
     Given I am an anonymous user
      When I go to "/news?search=Varbase+Example+News"
       And wait
      Then I should see "Search by"
       And I should see "Type"
-      And I should see "Industry"
+      And I should see "Tags"
